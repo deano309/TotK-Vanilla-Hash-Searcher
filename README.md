@@ -1,1 +1,1 @@
-Basic UI to search through a list of known TotK Hases or names.
+Basic UI to search through a list of known TotK Hashes or names.
